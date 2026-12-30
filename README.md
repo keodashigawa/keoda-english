@@ -9,7 +9,7 @@
 | Decada B1 | [Тренажёр B1 на 10 дней](https://keodashigawa.github.io/decada-b1/) |
 | Random Word | [Слова A1–C1, истории и игры](https://keodashigawa.github.io/random-word/) |
 | Shadowing | [YouTube-канал Shadowing for dummies](https://www.youtube.com/@Shadowingfordummies) |
-| Key Links A2 Final | Личная страница в Claude, открывается только у автора |
+| Key Links A2 Final | [Подготовка к финалу A2](https://keodashigawa.github.io/key-links-a2/) |
 | Key Links B1 | [Сайт издательства к учебнику](https://mmpublications-hu.s3.eu-central-1.amazonaws.com/SCD/KLB1/MainMenu.html) |
 
 ## Что умеет
