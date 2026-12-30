@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="graphite">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Keoda English material</title>
+<meta name="description" content="Пять материалов по английскому в одном саду: нажми на персонажа и попадёшь в тренажёр, учебник или на канал для shadowing.">
+<meta property="og:title" content="Keoda English material">
+<meta property="og:description" content="All for learning English: пять материалов на одной странице.">
+<meta name="theme-color" content="#d9dad9">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('keoda-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#friends">К материалам</a>
+<header>
+  <a class="brand" href="#top" aria-label="Keoda, наверх"><span id="logo"></span>Keoda</a>
+  <div class="themes" role="group" aria-label="Цвета сайта">
+    <button data-t="graphite" title="Графит"><i></i><i></i><span>Графит</span></button>
+    <button data-t="garden" title="Сад"><i></i><i></i><span>Сад</span></button>
+    <button data-t="night" title="Ночь"><i></i><i></i><span>Ночь</span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="stage" id="stage">
+    <div class="far" id="far" aria-hidden="true"></div>
+    <div class="tree l" id="treeL" aria-hidden="true"></div>
+    <div class="tree r" id="treeR" aria-hidden="true"></div>
+    <div class="ground" id="ground" aria-hidden="true"></div>
+    <canvas id="leaves" aria-hidden="true"></canvas>
+    <div class="title">
+      <h1>Keoda English<span>material</span></h1>
+      <p>Нажми на персонажа, и он откроет свой материал.</p>
+    </div>
+    <nav class="friends" id="friends" aria-label="Материалы">
+      <a data-id="decada" href="https://keodashigawa.github.io/decada-b1/" target="_blank" rel="noopener"><b>Decada B1</b></a>
+      <a data-id="random" href="https://keodashigawa.github.io/random-word/" target="_blank" rel="noopener"><b>Random Word</b></a>
+      <a data-id="shadow" href="https://www.youtube.com/@Shadowingfordummies" target="_blank" rel="noopener"><b>Shadowing</b></a>
+      <a data-id="final" href="https://claude.ai/artifact/V5UPW7EeL9qnwwFHGFZfDS" target="_blank" rel="noopener"><b>Key Links A2 Final</b></a>
+      <a data-id="links" href="https://mmpublications-hu.s3.eu-central-1.amazonaws.com/SCD/KLB1/MainMenu.html" target="_blank" rel="noopener"><b>Key Links B1</b></a>
+    </nav>
+  </div>
+</section>
+
+<section class="reading" id="reading" aria-label="Книга о материалах">
+  <div class="desk">
+    <div class="book" id="book"></div>
+    <div class="marks" id="marks" role="group" aria-label="Закладки"></div>
+  </div>
+</section>
+
+<section class="day" id="day">
+  <i class="ball a"></i><i class="ball b"></i><i class="ball c"></i>
+  <div class="glass">
+    <div class="dayhead"><div><h2>30 минут<span>на сегодня</span></h2><p id="dayText" aria-live="polite"></p></div><div id="mood" aria-hidden="true"></div></div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Keoda English material</b></p>
+  <p>Key Links — учебник издательства MM Publications. Этот сайт сделан учеником и с издательством не связан.</p>
+  <p><a href="https://github.com/keodashigawa/keoda-english">Код на GitHub</a></p>
+</footer>
+
+<aside class="pop" id="pop">
+  <div class="card" id="popCard"><p class="all">All for learning English</p><div class="w"><b id="popW" lang="en"></b><span id="popR"></span><button id="popS" aria-label="Послушать слово"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4Zm12-.5a5 5 0 0 1 0 7M18.5 6a8.500 8.500 0 0 1 0 12"/></svg></button></div></div>
+  <button class="leafbtn" id="popB" aria-label="Новое слово из сада"><svg viewBox="0 0 40 40"><path class="f" d="M7 33C4 16 14 5 35 5c1 20-9 31-25 27Z"/><path class="v" d="M5 36 26 14M14 26l1-9M19 21l9 0"/></svg></button>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>
