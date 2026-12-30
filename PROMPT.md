@@ -9,7 +9,7 @@
 |---|---|---|
 | Decada B1 | https://keodashigawa.github.io/decada-b1/ | Подмигивает. Над головой отрывной календарь: дни листаются от 1 до 10 |
 | Random Word | https://keodashigawa.github.io/random-word/ | Удивлён. В облачке мысли меняются случайные слова |
-| Key Links A2 Final | личная страница в Claude | Сосредоточен, высунул язык. Шапочка выпускника, кисточка качается |
+| Key Links A2 Final | https://keodashigawa.github.io/key-links-a2/ | Сосредоточен, высунул язык. Шапочка выпускника, кисточка качается |
 | Key Links B1 | сайт издательства | Уверенная улыбка, тёмные очки, по стеклу бежит блик |
 | Shadowing | https://www.youtube.com/@Shadowingfordummies | Наушники, рот двигается, изо рта вылетает слово shadowing, за ним с задержкой его эхо |
 
